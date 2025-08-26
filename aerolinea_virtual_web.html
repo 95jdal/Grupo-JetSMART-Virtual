@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grupo JetSMART Virtual</title>
+  <meta name="description" content="Grupo JetSMART Virtual - Aerolínea virtual inspirada en JetSMART Colombia. Operamos en IVAO y VATSIM.">
+  <style>
+    :root{
+      --red:#c8102e;
+      --navy:#002244;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body {
+      margin: 0;
+      font-family: Inter, Arial, Helvetica, sans-serif;
+      background: #f5f7fa;
+      color: #222;
+      -webkit-font-smoothing:antialiased;
+    }
+    header{
+      background: linear-gradient(90deg,var(--red),var(--navy));
+      color: white;
+      padding: 1rem 1rem;
+    }
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 1rem}
+    .brand{
+      display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:center;
+      padding:0.5rem 0;
+    }
+    .brand img{height:64px;width:auto;display:block}
+    .brand h1{margin:0;font-size:1.6rem;letter-spacing:0.2px}
+
+    nav{
+      background:var(--navy);
+    }
+    .nav-inner{max-width:var(--max-width);margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0.4rem 1rem}
+    .navlinks{display:flex;gap:0.25rem}
+    .navlinks a{color:white;text-decoration:none;padding:0.6rem 0.8rem;display:inline-block}
+    .navlinks a:hover{background:var(--red);}
+    .menu-toggle{display:none;background:transparent;border:0;color:white;font-size:1.25rem}
+
+    section{padding:2rem 0}
+    h2{color:var(--navy);margin-bottom:0.75rem}
+    p.lead{max-width:900px;margin:0 auto}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+    .card{background:white;padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:0.6rem}
+
+    .cta{display:inline-block;background:var(--navy);color:white;padding:0.6rem 1rem;border-radius:8px;text-decoration:none}
+
+    footer{background:var(--navy);color:white;padding:1rem 0;text-align:center}
+    .disclaimer{font-size:0.9rem;color:#fff;opacity:0.9}
+
+    /* Responsive nav */
+    @media (max-width:800px){
+      .navlinks{display:none;flex-direction:column;background:var(--navy);position:absolute;left:0;right:0;top:64px;padding:0.5rem;border-top:1px solid rgba(255,255,255,0.05)}
+      .navlinks a{padding:0.8rem}
+      .menu-toggle{display:inline-block}
+      .brand{justify-content:center}
+    }
+
+    /* small details */
+    .logo-small{height:36px}
+    .meta-row{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <!-- Usa el logo generado localmente (assets/logo-grupo-jetsmart.png). Si no existe, cae al logo oficial. -->
+      <img src="assets/logo-grupo-jetsmart.png" alt="Grupo JetSMART Virtual - Logo" onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/6/62/Logo_JetSmart.svg'">
+      <div style="text-align:center">
+        <h1>Grupo JetSMART Virtual</h1>
+        <div style="font-size:0.95rem;opacity:0.95">Inspirado en JetSMART Colombia — Comunidad no oficial para IVAO & VATSIM</div>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner container">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Logo_JetSmart.svg" alt="Logo small" class="logo-small">
+      </div>
+      <div class="navlinks" id="navLinks">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#flota">Flota</a>
+        <a href="#rutas">Rutas</a>
+        <a href="#pilotos">Pilotos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="nosotros">
+      <div class="container">
+        <h2>Sobre Grupo JetSMART Virtual</h2>
+        <p class="lead">Grupo JetSMART Virtual es una comunidad de pilotos virtuales basada en la operación de JetSMART Colombia. No somos la aerolínea oficial; somos una representación para pilotos en IVAO y VATSIM que deseen volar con procedimientos y rutas inspiradas en la operación real.</p>
+      </div>
+    </section>
+
+    <section id="flota">
+      <div class="container">
+        <h2>Nuestra Flota (referencias reales)</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="https://www.airdatanews.com/wp-content/uploads/2024/04/jetsmart-airbus-a320.jpg" alt="A320 JetSMART">
+            <h3>A320neo</h3>
+            <p>El pilar de las operaciones regionales en JetSMART Colombia.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://aviacionaldia.com/wp-content/uploads/2025/02/jetsmart-plane.jpg" alt="JetSMART en pista">
+            <h3>A320 (foto en pista)</h3>
+            <p>Ejemplo de la librea y operaciones en aeródromos de la región.</p>
+          </article>
+
+          <article class="card">
+            <img src="https://simpleflying.com/wp-content/uploads/2024/03/jetsmart-colombia-approval.jpg" alt="JetSMART estacionado">
+            <h3>Flota en tierra</h3>
+            <p>Fotos públicas tomadas de reportes y prensa (referencias abajo).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="rutas">
+      <div class="container">
+        <h2>Rutas Inspiradas</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Bogotá – Medellín</h3>
+            <p>A320neo — frecuencia diaria (inspirada en la red real).</p>
+          </div>
+          <div class="card">
+            <h3>Bogotá – San Andrés</h3>
+            <p>Rutas regionales con alta demanda turística.</p>
+          </div>
+          <div class="card">
+            <h3>Santiago – Lima (ejemplo internacional)</h3>
+            <p>Rutas de mayor alcance con operadores A321XLR en la vida real (si aplica).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pilotos">
+      <div class="container">
+        <h2>Únete como Piloto Virtual</h2>
+        <p>Regístrate con tu perfil y horas de vuelo. Puedes usar el formulario público (Google Forms) y luego enlazarlo aquí.</p>
+        <!-- Inserta tu formulario de Google Forms aquí (cambia el src por el tuyo) -->
+        <div style="margin-top:1rem;text-align:center">
+          <a class="cta" href="https://forms.gle/" target="_blank" rel="noopener">Ir al formulario de registro (ejemplo)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container">
+        <h2>Contacto</h2>
+        <div class="meta-row">
+          <div class="card" style="text-align:left">
+            <strong>Email:</strong> contacto@jetsmartvirtual.example.com
+            <p style="margin:0.4rem 0 0 0">(Reemplaza por tu correo real)</p>
+          </div>
+          <div class="card" style="text-align:left">
+            <strong>Discord:</strong>
+            <p style="margin:0.4rem 0 0 0"><a href="#" target="_blank" rel="noopener">Invitación a Discord (tu enlace)</a></p>
+          </div>
+        </div>
+
+        <p style="margin-top:1rem">Nota: asegúrate de indicar claramente en tu web que <strong>no</strong> eres la aerolínea oficial y que se trata de una comunidad virtual para IVAO y VATSIM.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="disclaimer">© 2025 Grupo JetSMART Virtual — Proyecto no oficial. Inspirado en JetSMART Colombia. IVAO & VATSIM.</div>
+    </div>
+  </footer>
+
+  <script>
+    // sencillo toggle para menú móvil
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle && menuToggle.addEventListener('click', ()=>{
+      if(navLinks.style.display === 'flex') navLinks.style.display = '';
+      else navLinks.style.display = 'flex';
+    });
+  </script>
+</body>
+</html>
